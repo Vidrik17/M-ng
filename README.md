@@ -1,2 +1,2 @@
-# PatrickSaysRah.com
+# Vidrik.github.io
 ikka veel mäng
